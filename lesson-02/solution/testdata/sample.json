@@ -1,0 +1,12 @@
+{
+  "name": "Vibe Course",
+  "version": 2,
+  "users": [
+    {"name": "Alice", "role": "admin", "active": true},
+    {"name": "Bob", "role": "viewer", "active": false}
+  ],
+  "settings": {
+    "theme": "dark",
+    "notifications": {"email": true, "sms": false}
+  }
+}
