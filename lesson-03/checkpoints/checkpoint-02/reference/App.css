@@ -1,0 +1,145 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+/* Two-pane layout that fills the viewport */
+.app {
+  height: 100vh;
+}
+
+.editor-container {
+  display: flex;
+  height: 100%;
+}
+
+/* Each pane takes equal half of the screen */
+.editor-pane,
+.preview-pane {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.editor-pane {
+  border-right: 1px solid #ccc;
+  background: #f9f9f9;
+}
+
+/* Textarea fills its pane */
+.editor-textarea {
+  flex: 1;
+  resize: none;
+  border: none;
+  outline: none;
+  padding: 20px;
+  font-family: monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  background: #f9f9f9;
+}
+
+/* Preview scrolls independently */
+.preview-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 28px;
+}
+
+/* ── Preview Typography ─────────────────────────────────── */
+.preview-content h1,
+.preview-content h2,
+.preview-content h3,
+.preview-content h4,
+.preview-content h5,
+.preview-content h6 {
+  font-weight: 700;
+  line-height: 1.25;
+  margin-top: 1.4em;
+  margin-bottom: 0.5em;
+}
+
+.preview-content h1 {
+  font-size: 1.875rem;
+  margin-top: 0;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 0.4em;
+}
+
+.preview-content h2 {
+  font-size: 1.375rem;
+}
+
+.preview-content h3 {
+  font-size: 1.125rem;
+}
+
+.preview-content p {
+  margin-bottom: 1em;
+  line-height: 1.75;
+}
+
+.preview-content ul,
+.preview-content ol {
+  margin-bottom: 1em;
+  padding-left: 1.75em;
+}
+
+.preview-content li {
+  margin-bottom: 0.35em;
+  line-height: 1.65;
+}
+
+.preview-content blockquote {
+  margin: 1em 0;
+  padding: 0.75em 1.25em;
+  border-left: 4px solid #6366f1;
+  background: #f5f5ff;
+  color: #555;
+  font-style: italic;
+}
+
+.preview-content blockquote p {
+  margin: 0;
+}
+
+.preview-content code {
+  font-family: monospace;
+  font-size: 0.88em;
+  background: #f1f5f9;
+  color: #7c3aed;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+}
+
+.preview-content pre {
+  margin: 1em 0;
+  padding: 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+
+.preview-content pre code {
+  background: none;
+  color: inherit;
+  padding: 0;
+  border-radius: 0;
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
